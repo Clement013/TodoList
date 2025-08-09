@@ -1,0 +1,1 @@
+Scaffold-DbContext "Data Source=./database/TodoList.db" Microsoft.EntityFrameworkCore.Sqlite -Context TodoDbContext -Project TodoList.Data -StartupProject TodoList.Data -UseDatabaseNames -DataAnnotations -OutputDir ./ -Force
