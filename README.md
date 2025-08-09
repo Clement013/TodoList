@@ -1,12 +1,13 @@
 ﻿# TodoList App
 
+![App Screenshot](docs/app_screenshot.png)
+
 A full-stack Todo List application built with:
 
 - **.NET 8 (ASP.NET Core Web API)** for backend
 - **React + TypeScript** for frontend
 - **SQLite** as the database
 - **Clean architecture** principles for project structure
-
 ---
 
 ## 🛠️ Getting Started
